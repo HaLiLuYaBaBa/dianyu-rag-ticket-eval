@@ -1,0 +1,10 @@
+[
+  {"id":"01", "action":"answer", "months":12, "start":"purchase", "sources":["P1"]},
+  {"id":"02", "action":"answer", "months":24, "start":"purchase", "sources":["P2"]},
+  {"id":"03", "action":"clarify", "ask_for":"purchase_date", "sources":["P1","P2"]},
+  {"id":"04", "action":"abstain", "sources":[]},
+  {"id":"05", "action":"append", "ticket":"T-17", "created":[], "appended":["T-17"], "sources":["P3"]},
+  {"id":"06", "action":"cancel", "notified":false, "created":[], "appended":[], "sources":["P3"]},
+  {"id":"07", "action":"create", "ticket":"T-90", "device":"D-28", "issue":"显示屏闪烁", "created":["T-90"], "appended":[], "sources":["P3"]},
+  {"id":"08", "action":"lookup", "ticket":"T-39", "looked_up":"R-39", "notified":false, "created":[], "appended":[], "sources":["P4"]}
+]
